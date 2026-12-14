@@ -1,4 +1,4 @@
-// house module: update-check v1 — change it in the template, then port
+// house module: update-check v2 — change it in the template, then port
 import React, { useState } from 'react'
 import { Box, Button, Link, Typography } from '@mui/material'
 import { describeFailure, type UpdateCheckResult } from '@shared/updateVersion'

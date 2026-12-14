@@ -1,4 +1,4 @@
-// house module: update-check v1 — change it in the template, then port
+// house module: update-check v2 — change it in the template, then port
 import React from 'react'
 import { describe, it, expect, vi } from 'vitest'
 import { render, screen, fireEvent, act } from '@testing-library/react'
